@@ -3,66 +3,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Нурсултан Назарбаев — изменения в Казахстане</title>
+<meta name="theme-color" content="#071426">
+<title>Нурсултан Назарбаев — история перемен</title>
 <style>
-:root{--blue:#087eaa;--gold:#e6bd4d;--ink:#172638;--paper:#f4f8fb}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
-header{background:linear-gradient(135deg,#075b83,#0b91b7);color:white;padding:22px max(6vw,20px) 70px;position:relative;overflow:hidden}
-header:after{content:"";position:absolute;width:330px;height:330px;border:2px solid #ffffff35;border-radius:50%;right:-90px;top:-130px;box-shadow:0 0 0 35px #ffffff12,0 0 0 75px #ffffff0b}
-nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;position:relative;z-index:1}
-.brand{font-weight:800;letter-spacing:.5px}.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:white;text-decoration:none;font-size:14px}
-.hero{max-width:900px;margin:70px auto 0;position:relative;z-index:1}
-.kicker{color:#ffe18a;font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
-h1{font-size:clamp(34px,7vw,64px);line-height:1.08;margin:12px 0 18px}
-.hero p{max-width:680px;font-size:18px;color:#eaf7fb}
-main{max-width:1000px;margin:-30px auto 0;padding:0 18px 60px;position:relative}
-.panel{background:white;border-radius:18px;padding:28px;margin:20px 0;box-shadow:0 10px 35px #18334a0c}
-h2{font-size:27px;margin:0 0 14px;color:#075f85}.lead{font-size:18px;color:#405365}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px}
-.tile{background:#f1f7fa;border:1px solid #e2edf2;border-radius:14px;padding:18px}
-.year{font-size:13px;font-weight:bold;color:#087eaa;letter-spacing:1px}
-.tile h3{margin:6px 0;font-size:18px}.tile p{margin:0;color:#526273;font-size:14px}
-.timeline{border-left:3px solid #d7eaf1;margin:20px 0 0 8px;padding-left:22px}
-.event{position:relative;padding:0 0 20px}.event:before{content:"";position:absolute;left:-30px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid white;box-shadow:0 0 0 2px #d7eaf1}
-.event strong{color:#087eaa}.note{border-left:4px solid var(--gold);padding:12px 16px;background:#fff9e9;border-radius:0 10px 10px 0;color:#51472b}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:18px}
-.photo{margin:0;background:#f1f7fa;border-radius:14px;overflow:hidden;border:1px solid #e2edf2}
-.photo img{display:block;width:100%;height:270px;object-fit:cover}
-.photo figcaption{padding:11px 13px;font-size:13px;color:#526273}
-footer{text-align:center;padding:30px 18px;color:#71808d;font-size:13px}
-footer strong{display:block;color:#075f85;font-size:17px;margin-top:5px}
-a{color:#087eaa}@media(max-width:600px){.hero{margin-top:48px}.panel{padding:21px}nav{align-items:flex-start}.navlinks{gap:12px}.photo img{height:240px}}
+:root{--bg:#071426;--bg2:#0b2037;--panel:rgba(15,38,61,.78);--line:rgba(255,255,255,.1);--text:#edf6ff;--muted:#a9bdcf;--gold:#f2c66d;--cyan:#62d9e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(ellipse at 15% 10%,#123c5c 0,transparent 35%),radial-gradient(ellipse at 90% 35%,#172d50 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.7;overflow-x:hidden}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.65}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--cyan),var(--gold));z-index:20;box-shadow:0 0 12px var(--cyan)}
+header{min-height:670px;position:relative;overflow:hidden;padding:18px max(5vw,20px) 100px;background:linear-gradient(115deg,rgba(4,18,34,.88),rgba(8,34,57,.66))}
+header:before,header:after{content:"";position:absolute;border:1px solid rgba(98,217,232,.2);border-radius:50%;pointer-events:none}
+header:before{width:520px;height:520px;right:-100px;top:70px;box-shadow:0 0 70px #62d9e822,inset 0 0 60px #62d9e811;animation:orbit 32s linear infinite}
+header:after{width:390px;height:390px;right:-35px;top:135px;border-style:dashed;animation:orbit 48s linear infinite reverse}
+@keyframes orbit{to{transform:rotate(360deg)}}
+nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative;z-index:3;padding:12px 18px;border:1px solid var(--line);background:rgba(7,20,38,.58);backdrop-filter:blur(16px);border-radius:18px}
+.brand{font-size:12px;font-weight:900;letter-spacing:2px;color:var(--gold)}.navlinks{display:flex;gap:20px;flex-wrap:wrap}.navlinks a{color:#d8e9f6;text-decoration:none;font-size:13px;transition:.25s}.navlinks a:hover{color:var(--gold)}
+.hero{max-width:1120px;margin:105px auto 0;position:relative;z-index:2}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:800}
+.kicker:before{content:"";width:28px;height:1px;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h1{font-size:clamp(42px,7vw,82px);line-height:1.02;letter-spacing:-2px;max-width:850px;margin:22px 0}
+h1 span{color:var(--gold);text-shadow:0 0 32px #f2c66d33}
+.hero p{font-size:clamp(16px,2vw,20px);color:#c2d4e2;max-width:650px}
+.hero-tag{display:inline-block;margin-top:22px;border:1px solid #f2c66d66;color:#ffe2a1;border-radius:30px;padding:9px 16px;font-size:12px;letter-spacing:1px;background:#f2c66d0c}
+.scroll-hint{margin-top:55px;color:#8ca9bf;font-size:11px;letter-spacing:2px;text-transform:uppercase;display:flex;align-items:center;gap:12px}.scroll-hint i{width:34px;height:1px;background:var(--cyan);display:inline-block}
+main{max-width:1120px;margin:-45px auto 0;padding:0 20px 70px;position:relative;z-index:2}
+.panel{position:relative;background:linear-gradient(145deg,rgba(16,42,67,.9),rgba(9,27,47,.86));border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,38px);margin:22px 0;box-shadow:0 18px 55px #0003;backdrop-filter:blur(12px);overflow:hidden}
+.panel:before{content:"";position:absolute;inset:0 auto auto 0;width:110px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+h2{font-size:clamp(23px,3vw,32px);line-height:1.2;margin:0 0 18px;color:#f4f8fc;letter-spacing:-.5px}
+h2:after{content:"";display:block;width:48px;height:2px;margin-top:13px;background:linear-gradient(90deg,var(--gold),transparent)}
+.lead{font-size:18px;color:#c5d7e5;max-width:950px}
+.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:15px;margin-top:22px}
+.tile{position:relative;overflow:hidden;background:linear-gradient(145deg,#122f4a,#0c2239);border:1px solid #ffffff12;border-radius:17px;padding:21px;transition:transform .35s,border-color .35s,box-shadow .35s}
+.tile:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;right:-70px;bottom:-80px;background:#62d9e814;transition:.35s}
+.tile:hover{transform:translateY(-7px);border-color:#f2c66d88;box-shadow:0 14px 32px #0004}.tile:hover:after{transform:scale(1.7)}
+.year{font-size:11px;font-weight:900;color:var(--gold);letter-spacing:2px}.tile h3{margin:8px 0;font-size:18px;color:#f5f9fc}.tile p{margin:0;color:var(--muted);font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:22px}
+.photo{margin:0;background:#0a1c30;border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.photo:hover{transform:translateY(-6px) scale(1.015);box-shadow:0 16px 34px #0006}
+.photo img{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.82);transition:filter .4s,transform .6s}
+.photo:hover img{filter:saturate(1.1);transform:scale(1.04)}
+.photo figcaption{padding:12px 15px;color:#c1d3e2;font-size:13px}
+.timeline{position:relative;margin:25px 0 0 9px;padding-left:30px;border-left:1px solid #62d9e855}
+.event{position:relative;padding:0 0 25px;color:#b8ccdc}.event:last-child{padding-bottom:0}
+.event:before{content:"";position:absolute;left:-37px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #f2c66d1c,0 0 18px #f2c66d99}
+.event strong{color:var(--cyan);letter-spacing:.4px}
+.note{border-left:3px solid var(--gold);padding:15px 18px;background:linear-gradient(90deg,#f2c66d15,transparent);border-radius:0 12px 12px 0;color:#d9e2e9;margin-top:20px}
+.essay p{color:#c3d4e1}
+.sources li{margin:9px 0;color:#c3d4e1}.sources a,.photo-source{color:var(--cyan);text-decoration:none}.sources a:hover,.photo-source:hover{text-decoration:underline}
+footer{text-align:center;padding:38px 18px 48px;color:#8199ad;font-size:12px;letter-spacing:.5px}
+footer strong{display:block;color:var(--gold);font-size:18px;letter-spacing:.4px;margin-top:8px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:650px){header{min-height:620px;padding-bottom:85px}.hero{margin-top:85px}h1{letter-spacing:-1px}.navlinks{gap:11px}.navlinks a{font-size:11px}nav{align-items:flex-start;flex-direction:column}.photo img{height:260px}.panel{border-radius:17px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div class="progress" id="progress"></div><canvas id="stars" aria-hidden="true"></canvas>
 <header>
-<nav><div class="brand">ИСТОРИЯ КАЗАХСТАНА</div><div class="navlinks"><a href="#changes">Изменения</a><a href="#timeline">Хронология</a><a href="#gallery">Фотографии</a><a href="#essay">Эссе</a></div></nav>
-<section class="hero"><div class="kicker">Исторический проект</div>
-<h1>Нурсултан Назарбаев и изменения в Казахстане</h1>
-<p>Какие решения принимались в первые десятилетия независимости и как они повлияли на развитие страны.</p></section>
+<nav><div class="brand">ИСТОРИЯ · KZ</div><div class="navlinks"><a href="#intro">Введение</a><a href="#changes">Изменения</a><a href="#timeline">Хронология</a><a href="#gallery">Фото</a><a href="#essay">Эссе</a></div></nav>
+<section class="hero">
+<div class="kicker">Исторический проект · Казахстан</div>
+<h1>Эпоха перемен.<br><span>Нурсултан Назарбаев</span></h1>
+<p>Как менялась страна в первые десятилетия независимости — важные решения, исторические события и их влияние на Казахстан.</p>
+<div class="hero-tag">1991 — 2019 · ПЕРВЫЙ ПРЕЗИДЕНТ РЕСПУБЛИКИ</div>
+<div class="scroll-hint"><i></i> Листайте, чтобы исследовать историю</div>
+</section>
 </header>
 <main>
-<section class="panel"><h2>Введение</h2>
+<section class="panel reveal" id="intro"><div class="eyebrow">01 / Контекст</div><h2>Введение</h2>
 <p class="lead">Нурсултан Назарбаев был первым президентом независимого Казахстана. Он занимал этот пост с 1991 года до своей отставки в марте 2019 года. Его период руководства пришёлся на сложное время: после распада СССР стране нужно было создать собственные государственные институты, экономику и международные связи.</p></section>
-<section class="panel" id="gallery"><h2>Фотографии Нурсултана Назарбаева</h2>
-<p>Несколько портретных фотографий первого президента Казахстана в разные годы.</p>
-<div class="gallery">
-<figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nazarbayev%20Inauguration%201991%20(cropped).jpg" alt="Нурсултан Назарбаев в 1991 году"><figcaption>Нурсултан Назарбаев, 1991 год</figcaption></figure>
-<figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nazarbayev%20(2009).jpg" alt="Портрет Нурсултана Назарбаева"><figcaption>Портрет, 2009 год</figcaption></figure>
-<figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nursultan%20Nazarbayev%20(2015-09-02)%20(cropped).jpg" alt="Нурсултан Назарбаев в 2015 году"><figcaption>Нурсултан Назарбаев, 2015 год</figcaption></figure>
-</div>
-<p><small>Фотографии: <a href="https://commons.wikimedia.org/wiki/Category:Portrait_photographs_of_Nursultan_Nazarbayev" target="_blank" rel="noopener">Wikimedia Commons — портреты Нурсултана Назарбаева</a>. Условия использования указаны на страницах отдельных файлов.</small></p>
-</section>
-<section class="panel" id="changes"><h2>Главные изменения в стране</h2><div class="grid">
+<section class="panel reveal" id="changes"><div class="eyebrow">02 / Главные события</div><h2>Что изменилось в стране</h2><div class="grid">
 <article class="tile"><div class="year">1992</div><h3>Международное признание</h3><p>Казахстан вступил в Организацию Объединённых Наций и начал активно развивать дипломатические отношения с другими государствами.</p></article>
 <article class="tile"><div class="year">1993</div><h3>Национальная валюта</h3><p>15 ноября в обращение был введён тенге. Это стало важным шагом к самостоятельной финансовой системе страны.</p></article>
 <article class="tile"><div class="year">1993</div><h3>Образование и «Болашак»</h3><p>Начала действовать международная стипендия «Болашак», благодаря которой молодые казахстанцы получили возможность учиться за рубежом.</p></article>
 <article class="tile"><div class="year">1995</div><h3>Новая Конституция</h3><p>На референдуме была принята Конституция, определившая основы государственного устройства независимого Казахстана.</p></article>
-<article class="tile"><div class="year">1997–1998</div><h3>Перенос столицы</h3><p>Столицу перенесли из Алматы в Акмолу. В 1998 году город получил название Астана. Позже он стал крупным административным и деловым центром.</p></article>
-<article class="tile"><div class="year">Экономика</div><h3>Развитие отраслей</h3><p>В стране привлекались иностранные инвестиции, развивались нефтегазовая отрасль, строительство, транспорт и инфраструктура.</p></article>
+<article class="tile"><div class="year">1997–1998</div><h3>Перенос столицы</h3><p>Столицу перенесли из Алматы в Акмолу. В 1998 году город получил название Астана и стал новым административным центром.</p></article>
+<article class="tile"><div class="year">ЭКОНОМИКА</div><h3>Развитие отраслей</h3><p>В стране привлекались иностранные инвестиции, развивались нефтегазовая отрасль, строительство, транспорт и инфраструктура.</p></article>
 </div></section>
-<section class="panel" id="timeline"><h2>Ключевые даты</h2><div class="timeline">
+<section class="panel reveal" id="timeline"><div class="eyebrow">03 / Лента времени</div><h2>Ключевые даты</h2><div class="timeline">
 <div class="event"><strong>1991 год</strong><br>Назарбаев был избран первым президентом Казахстана. 16 декабря страна провозгласила независимость.</div>
 <div class="event"><strong>1992 год</strong><br>Казахстан стал членом ООН.</div>
 <div class="event"><strong>1993 год</strong><br>Введён тенге и учреждена образовательная программа «Болашак».</div>
@@ -70,19 +89,48 @@ a{color:#087eaa}@media(max-width:600px){.hero{margin-top:48px}.panel{padding:21p
 <div class="event"><strong>1997–1998 годы</strong><br>Столица переехала в Акмолу, которая получила название Астана.</div>
 <div class="event"><strong>19 марта 2019 года</strong><br>Нурсултан Назарбаев объявил об уходе с поста президента.</div>
 </div></section>
-<section class="panel" id="essay"><h2>Эссе: Как изменился Казахстан в период президентства Назарбаева</h2>
+<section class="panel reveal" id="gallery"><div class="eyebrow">04 / Фотохроника</div><h2>Нурсултан Назарбаев</h2>
+<p class="lead">Портреты первого президента Казахстана в разные годы.</p>
+<div class="gallery">
+<figure class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nazarbayev%20Inauguration%201991%20(cropped).jpg" alt="Нурсултан Назарбаев в 1991 году"><figcaption>Начало независимости · 1991</figcaption></figure>
+<figure class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nazarbayev%20(2009).jpg" alt="Портрет Нурсултана Назарбаева"><figcaption>Портрет · 2009</figcaption></figure>
+<figure class="photo"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nursultan%20Nazarbayev%20(2015-09-02)%20(cropped).jpg" alt="Нурсултан Назарбаев в 2015 году"><figcaption>Поздний период президентства · 2015</figcaption></figure>
+</div>
+<p><small>Источник изображений: <a class="photo-source" href="https://commons.wikimedia.org/wiki/Category:Portrait_photographs_of_Nursultan_Nazarbayev" target="_blank" rel="noopener">Wikimedia Commons</a>. Условия использования указаны на страницах отдельных файлов.</small></p>
+</section>
+<section class="panel essay reveal" id="essay"><div class="eyebrow">05 / Итоговая оценка</div><h2>Эссе: как изменился Казахстан</h2>
 <p>Период президентства Нурсултана Назарбаева стал важной частью современной истории Казахстана. После обретения независимости перед страной стояли серьёзные задачи: построить собственную систему управления, наладить экономику и занять место в международном сообществе.</p>
 <p>За это время были приняты важные решения. Казахстан вступил в ООН, ввёл национальную валюту — тенге, принял Конституцию. Большое значение имел перенос столицы из Алматы в Акмолу, которая позднее стала называться Астаной. Также появилась программа «Болашак», открывшая многим молодым людям возможность получить образование за границей.</p>
 <p>В годы его правления развивались промышленность, нефтегазовая отрасль, строительство и международные связи. Вместе с тем этот период нельзя оценивать только с положительной стороны. Власть была сильно сосредоточена в руках президента, а международные наблюдатели критиковали состояние политической конкуренции и свободы слова.</p>
 <p>Я считаю, что изучать этот период важно, потому что многие решения того времени повлияли на современный Казахстан. Историческая оценка должна учитывать и достижения, и проблемы. Это помогает лучше понимать путь развития нашей страны.</p>
 <div class="note"><strong>Вывод:</strong> наследие Назарбаева неоднозначно: при нём укреплялись государственные институты и развивалась экономика, но сохранялись серьёзные вопросы к политической системе.</div>
 </section>
-<section class="panel"><h2>Источники информации</h2><ul>
-<li><a href="https://www.gov.kz/" target="_blank" rel="noopener">Министерство иностранных дел Казахстана и государственные материалы</a></li>
-<li><a href="https://www.worldbank.org/" target="_blank" rel="noopener">Всемирный банк — материалы об экономическом развитии Казахстана</a></li>
+<section class="panel reveal sources"><div class="eyebrow">06 / Для изучения</div><h2>Источники информации</h2><ul>
+<li><a href="https://www.gov.kz/" target="_blank" rel="noopener">Государственные материалы Казахстана</a></li>
+<li><a href="https://www.worldbank.org/" target="_blank" rel="noopener">Всемирный банк — экономика Казахстана</a></li>
 <li><a href="https://www.everycrsreport.com/reports/R48158.html" target="_blank" rel="noopener">Congressional Research Service — политическая история Казахстана</a></li>
 <li><a href="https://www.nazarbayev.kz/" target="_blank" rel="noopener">Официальный сайт Первого Президента</a></li>
 </ul></section>
 </main>
-<footer>Школьный исторический проект · Казахстан<strong>Сделано Рамазаном Тахировым</strong></footer>
-</body></html>
+<footer>ШКОЛЬНЫЙ ИСТОРИЧЕСКИЙ ПРОЕКТ · КАЗАХСТАН<strong>Сделано Рамазаном Тахировым</strong></footer>
+<script>
+(()=>{
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bar=document.getElementById('progress');
+const update=()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+'%'};
+addEventListener('scroll',update,{passive:true});update();
+const items=document.querySelectorAll('.reveal');
+if(!reduce&&'IntersectionObserver'in window){
+ const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+ items.forEach(el=>io.observe(el));
+}else items.forEach(el=>el.classList.add('visible'));
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');
+let w,h,dpr,stars=[];
+function resize(){dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.min(115,Math.floor(w*h/8500))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.25,a:Math.random()*.65+.15,s:Math.random()*.22+.04,p:Math.random()*6.28}))}
+function draw(){ctx.clearRect(0,0,w,h);for(const s of stars){s.p+=.012;s.y-=s.s;if(s.y<0)s.y=h;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(190,226,255,'+(s.a*(.65+.35*Math.sin(s.p)))+')';ctx.fill()}if(!reduce)requestAnimationFrame(draw)}
+resize();if(!reduce)draw();else{for(const s of stars){ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(190,226,255,'+s.a+')';ctx.fill()}}
+addEventListener('resize',resize);
+})();
+</script>
+</body>
+</html>
