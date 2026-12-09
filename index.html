@@ -56,6 +56,43 @@ footer strong{display:block;color:var(--gold);font-size:18px;letter-spacing:.4px
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:translateY(0)}
 @media(max-width:650px){header{min-height:620px;padding-bottom:85px}.hero{margin-top:85px}h1{letter-spacing:-1px}.navlinks{gap:11px}.navlinks a{font-size:11px}nav{align-items:flex-start;flex-direction:column}.photo img{height:260px}.panel{border-radius:17px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Возврат к светлой небесно-голубой и золотой палитре Казахстана */
+:root{--bg:#edf7fb;--bg2:#dff1f8;--panel:rgba(255,255,255,.9);--line:rgba(24,105,145,.16);--text:#17384d;--muted:#547286;--gold:#d49a28;--cyan:#168db8}
+body{background:radial-gradient(ellipse at 12% 12%,#c9edf8 0,transparent 38%),radial-gradient(ellipse at 90% 30%,#dceefa 0,transparent 35%),#edf7fb;color:#17384d}
+header{background:linear-gradient(125deg,#087eae 0%,#08628f 55%,#124d79 100%)}
+header:before{border-color:#b7edff66;box-shadow:0 0 70px #a9edff55,inset 0 0 60px #a9edff22}
+header:after{border-color:#f8d98c88}
+nav{background:#ffffff20;border-color:#ffffff50;box-shadow:0 8px 30px #003b5c22}
+.brand{color:#ffe09a}.navlinks a{color:#effaff}.navlinks a:hover{color:#ffe09a}
+.kicker{color:#ffe09a}.kicker:before{background:#ffe09a;box-shadow:0 0 12px #ffe09a}
+h1 span{color:#ffe09a;text-shadow:0 0 32px #ffe09a66}
+.hero p{color:#e2f5ff}.hero-tag{border-color:#ffe09a99;color:#fff0c5;background:#ffe09a18}
+.scroll-hint{color:#d0ebf7}.scroll-hint i{background:#9beaff}
+.panel{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(241,250,253,.94));border-color:#b7d9e7;box-shadow:0 14px 38px #24546c12}
+.panel:before{background:linear-gradient(90deg,#d49a28,transparent)}
+h2{color:#173e57}h2:after{background:linear-gradient(90deg,#d49a28,transparent)}
+.lead{color:#45677b}.eyebrow{color:#168db8}
+.tile{background:linear-gradient(145deg,#f1faff,#e3f3f9);border-color:#c6e2ed}
+.tile:after{background:#168db81c}.tile:hover{border-color:#d49a28;box-shadow:0 14px 32px #235a741c}
+.tile h3{color:#17415b}.tile p{color:#587487}.year{color:#a87513}
+.photo{background:#eaf5f9;border-color:#c6e2ed}.photo figcaption{color:#345b70}
+.timeline{border-left-color:#79bfd6}.event{color:#496c80}.event strong{color:#087fa9}
+.event:before{background:#d49a28;box-shadow:0 0 0 5px #d49a281e,0 0 18px #d49a2877;animation:nodePulse 2.2s ease-in-out infinite}
+.note{background:linear-gradient(90deg,#f5dca733,transparent);color:#36596c}
+.essay p{color:#496b7e}.sources li{color:#496b7e}.sources a,.photo-source{color:#087fa9}
+footer{color:#668396}footer strong{color:#a87513}
+#stars{opacity:.5}
+.motion-orb{position:absolute;z-index:1;pointer-events:none;border-radius:50%;filter:blur(.2px)}
+.motion-orb.one{width:18px;height:18px;right:17%;top:30%;background:radial-gradient(circle at 35% 35%,#fff,#ffe09a 42%,#d49a28);box-shadow:0 0 28px #ffe09a;animation:driftOne 7s ease-in-out infinite}
+.motion-orb.two{width:10px;height:10px;right:38%;top:62%;background:#a8efff;box-shadow:0 0 22px #a8efff;animation:driftTwo 5.5s ease-in-out infinite}
+.motion-orb.three{width:7px;height:7px;right:9%;top:68%;background:#fff;box-shadow:0 0 18px #fff;animation:driftThree 8s ease-in-out infinite}
+@keyframes driftOne{0%,100%{transform:translate(0,0)}50%{transform:translate(-32px,-46px)}}
+@keyframes driftTwo{0%,100%{transform:translate(0,0)}50%{transform:translate(24px,-34px)}}
+@keyframes driftThree{0%,100%{transform:translate(0,0);opacity:.45}50%{transform:translate(-22px,28px);opacity:1}}
+@keyframes nodePulse{0%,100%{transform:scale(1);box-shadow:0 0 0 5px #d49a281e,0 0 12px #d49a2866}50%{transform:scale(1.22);box-shadow:0 0 0 9px #d49a2810,0 0 24px #d49a28aa}}
+@media(prefers-reduced-motion:reduce){.motion-orb,.event:before{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -63,6 +100,7 @@ footer strong{display:block;color:var(--gold);font-size:18px;letter-spacing:.4px
 <header>
 <nav><div class="brand">ИСТОРИЯ · KZ</div><div class="navlinks"><a href="#intro">Введение</a><a href="#changes">Изменения</a><a href="#timeline">Хронология</a><a href="#gallery">Фото</a><a href="#essay">Эссе</a></div></nav>
 <section class="hero">
+<div class="motion-orb one" aria-hidden="true"></div><div class="motion-orb two" aria-hidden="true"></div><div class="motion-orb three" aria-hidden="true"></div>
 <div class="kicker">Исторический проект · Казахстан</div>
 <h1>Эпоха перемен.<br><span>Нурсултан Назарбаев</span></h1>
 <p>Как менялась страна в первые десятилетия независимости — важные решения, исторические события и их влияние на Казахстан.</p>
