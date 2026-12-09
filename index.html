@@ -26,13 +26,18 @@ h2{font-size:27px;margin:0 0 14px;color:#075f85}.lead{font-size:18px;color:#4053
 .timeline{border-left:3px solid #d7eaf1;margin:20px 0 0 8px;padding-left:22px}
 .event{position:relative;padding:0 0 20px}.event:before{content:"";position:absolute;left:-30px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid white;box-shadow:0 0 0 2px #d7eaf1}
 .event strong{color:#087eaa}.note{border-left:4px solid var(--gold);padding:12px 16px;background:#fff9e9;border-radius:0 10px 10px 0;color:#51472b}
-footer{text-align:center;padding:28px;color:#71808d;font-size:13px}
-a{color:#087eaa}@media(max-width:600px){.hero{margin-top:48px}.panel{padding:21px}nav{align-items:flex-start}.navlinks{gap:12px}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:18px}
+.photo{margin:0;background:#f1f7fa;border-radius:14px;overflow:hidden;border:1px solid #e2edf2}
+.photo img{display:block;width:100%;height:270px;object-fit:cover}
+.photo figcaption{padding:11px 13px;font-size:13px;color:#526273}
+footer{text-align:center;padding:30px 18px;color:#71808d;font-size:13px}
+footer strong{display:block;color:#075f85;font-size:17px;margin-top:5px}
+a{color:#087eaa}@media(max-width:600px){.hero{margin-top:48px}.panel{padding:21px}nav{align-items:flex-start}.navlinks{gap:12px}.photo img{height:240px}}
 </style>
 </head>
 <body>
 <header>
-<nav><div class="brand">ИСТОРИЯ КАЗАХСТАНА</div><div class="navlinks"><a href="#changes">Изменения</a><a href="#timeline">Хронология</a><a href="#essay">Эссе</a></div></nav>
+<nav><div class="brand">ИСТОРИЯ КАЗАХСТАНА</div><div class="navlinks"><a href="#changes">Изменения</a><a href="#timeline">Хронология</a><a href="#gallery">Фотографии</a><a href="#essay">Эссе</a></div></nav>
 <section class="hero"><div class="kicker">Исторический проект</div>
 <h1>Нурсултан Назарбаев и изменения в Казахстане</h1>
 <p>Какие решения принимались в первые десятилетия независимости и как они повлияли на развитие страны.</p></section>
@@ -40,6 +45,15 @@ a{color:#087eaa}@media(max-width:600px){.hero{margin-top:48px}.panel{padding:21p
 <main>
 <section class="panel"><h2>Введение</h2>
 <p class="lead">Нурсултан Назарбаев был первым президентом независимого Казахстана. Он занимал этот пост с 1991 года до своей отставки в марте 2019 года. Его период руководства пришёлся на сложное время: после распада СССР стране нужно было создать собственные государственные институты, экономику и международные связи.</p></section>
+<section class="panel" id="gallery"><h2>Фотографии Нурсултана Назарбаева</h2>
+<p>Несколько портретных фотографий первого президента Казахстана в разные годы.</p>
+<div class="gallery">
+<figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nazarbayev%20Inauguration%201991%20(cropped).jpg" alt="Нурсултан Назарбаев в 1991 году"><figcaption>Нурсултан Назарбаев, 1991 год</figcaption></figure>
+<figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nazarbayev%20(2009).jpg" alt="Портрет Нурсултана Назарбаева"><figcaption>Портрет, 2009 год</figcaption></figure>
+<figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nursultan%20Nazarbayev%20(2015-09-02)%20(cropped).jpg" alt="Нурсултан Назарбаев в 2015 году"><figcaption>Нурсултан Назарбаев, 2015 год</figcaption></figure>
+</div>
+<p><small>Фотографии: <a href="https://commons.wikimedia.org/wiki/Category:Portrait_photographs_of_Nursultan_Nazarbayev" target="_blank" rel="noopener">Wikimedia Commons — портреты Нурсултана Назарбаева</a>. Условия использования указаны на страницах отдельных файлов.</small></p>
+</section>
 <section class="panel" id="changes"><h2>Главные изменения в стране</h2><div class="grid">
 <article class="tile"><div class="year">1992</div><h3>Международное признание</h3><p>Казахстан вступил в Организацию Объединённых Наций и начал активно развивать дипломатические отношения с другими государствами.</p></article>
 <article class="tile"><div class="year">1993</div><h3>Национальная валюта</h3><p>15 ноября в обращение был введён тенге. Это стало важным шагом к самостоятельной финансовой системе страны.</p></article>
@@ -70,5 +84,5 @@ a{color:#087eaa}@media(max-width:600px){.hero{margin-top:48px}.panel{padding:21p
 <li><a href="https://www.nazarbayev.kz/" target="_blank" rel="noopener">Официальный сайт Первого Президента</a></li>
 </ul></section>
 </main>
-<footer>Школьный исторический проект · Казахстан</footer>
+<footer>Школьный исторический проект · Казахстан<strong>Сделано Рамазаном Тахировым</strong></footer>
 </body></html>
